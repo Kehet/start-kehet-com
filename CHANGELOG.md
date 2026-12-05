@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.5.6](https://github.com/Kehet/start-kehet-com/compare/v0.5.5...v0.5.6) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#329](https://github.com/Kehet/start-kehet-com/issues/329)) ([16284b2](https://github.com/Kehet/start-kehet-com/commit/16284b2e4ca66a91e97da16b26067bbef88ad7d6))
+* **deps:** update dependency vite to v8.4.0 ([#326](https://github.com/Kehet/start-kehet-com/issues/326)) ([0233009](https://github.com/Kehet/start-kehet-com/commit/0233009b2a9e78d3750db31497f071f5e811c3e5))
+* **deps:** update dependency vite to v8.4.1 ([#328](https://github.com/Kehet/start-kehet-com/issues/328)) ([df87cee](https://github.com/Kehet/start-kehet-com/commit/df87ceec11f90c3e2bc30940383ec243df96ef74))
+
 ## [0.5.5](https://github.com/Kehet/start-kehet-com/compare/v0.5.4...v0.5.5) (2026-11-27)
 
 
