@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.8](https://github.com/Kehet/start-kehet-com/compare/v0.5.7...v0.5.8) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([#333](https://github.com/Kehet/start-kehet-com/issues/333)) ([161efa2](https://github.com/Kehet/start-kehet-com/commit/161efa23e2824d2faf3568e5e9ea6cd134efce76))
+
 ## [0.5.7](https://github.com/Kehet/start-kehet-com/compare/v0.5.6...v0.5.7) (2026-12-12)
 
 
