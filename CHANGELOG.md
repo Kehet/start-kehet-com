@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.10](https://github.com/Kehet/start-kehet-com/compare/v0.5.9...v0.5.10) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** update actions/upload-pages-artifact action to v5.0.1 ([#338](https://github.com/Kehet/start-kehet-com/issues/338)) ([c8f5df2](https://github.com/Kehet/start-kehet-com/commit/c8f5df2932e986c2974b1a45a432ac216f753069))
+
 ## [0.5.9](https://github.com/Kehet/start-kehet-com/compare/v0.5.8...v0.5.9) (2026-12-18)
 
 
