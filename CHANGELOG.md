@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.12](https://github.com/Kehet/start-kehet-com/compare/v0.5.11...v0.5.12) (2026-12-27)
+
+
+### Bug Fixes
+
+* **deps:** update dependency vite to v8.4.6 ([#344](https://github.com/Kehet/start-kehet-com/issues/344)) ([4be9443](https://github.com/Kehet/start-kehet-com/commit/4be944334b459a0e1174aef396df423e7f0ac267))
+
 ## [0.5.11](https://github.com/Kehet/start-kehet-com/compare/v0.5.10...v0.5.11) (2026-12-26)
 
 
