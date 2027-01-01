@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.13](https://github.com/Kehet/start-kehet-com/compare/v0.5.12...v0.5.13) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update amannn/action-semantic-pull-request action to v6.1.5 ([#346](https://github.com/Kehet/start-kehet-com/issues/346)) ([2d5fed2](https://github.com/Kehet/start-kehet-com/commit/2d5fed20d9096b8bf85f6bb713d370ad9f3ae66a))
+
 ## [0.5.12](https://github.com/Kehet/start-kehet-com/compare/v0.5.11...v0.5.12) (2026-12-27)
 
 
